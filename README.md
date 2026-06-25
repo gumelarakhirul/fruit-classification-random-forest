@@ -1,1 +1,115 @@
-# fruit-classification-random-forest
+# 🍎 Random Forest Fruit Classification
+
+Implementasi algoritma **Random Forest** menggunakan **Python** dan **Scikit-learn** untuk melakukan klasifikasi buah berdasarkan karakteristik fisiknya.
+
+## 📌 Deskripsi
+
+Project ini merupakan implementasi algoritma **Random Forest Classifier** pada dataset klasifikasi buah. Seluruh proses dilakukan mulai dari **Data Understanding**, **Data Cleaning**, **Exploratory Data Analysis (EDA)**, **Preprocessing**, **Training Model**, **Evaluasi**, hingga **Prediksi Data Baru**.
+
+## 📂 Dataset
+
+Dataset terdiri dari **30 data** dengan atribut:
+
+- `kulit_buah`
+- `warna`
+- `ukuran`
+- `tekstur`
+
+Target:
+
+- `kelas`
+  - Aman
+  - Berbahaya
+
+## ⚙️ Library yang Digunakan
+
+- pandas
+- matplotlib
+- scikit-learn
+- joblib
+
+Install dependency:
+
+```bash
+pip install pandas matplotlib scikit-learn joblib
+```
+
+## 🚀 Tahapan
+
+- Import Dataset
+- Data Understanding
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Feature & Target Selection
+- One Hot Encoding
+- Train-Test Split
+- Random Forest Training
+- Model Evaluation
+- Feature Importance Analysis
+- Save & Load Model
+- Prediction
+
+## 📊 Hasil Evaluasi
+
+Percobaan dilakukan menggunakan tiga nilai **n_estimators**.
+
+| n_estimators | Accuracy |
+|--------------|----------|
+| 50 | 66.67% |
+| 100 | 66.67% |
+| 200 | 66.67% |
+
+Model terbaik kemudian digunakan untuk:
+
+- Analisis Feature Importance
+- Menyimpan model (`random_forest_buah.pkl`)
+- Prediksi data baru
+
+## 📈 Feature Importance
+
+Fitur yang paling berpengaruh terhadap prediksi model adalah:
+
+1. Warna Hijau
+2. Warna Coklat
+3. Tekstur Keras
+
+Sedangkan fitur dengan pengaruh paling kecil adalah **Ukuran Kecil**.
+
+## 📁 Struktur Project
+
+```
+random-forest-fruit-classification/
+│
+├── dataset_buah_klasifikasi.csv
+├── Latihan_Random_Forest_027.ipynb
+├── random_forest_buah.pkl
+├── README.md
+└── images/
+```
+
+## ▶️ Menjalankan Project
+
+1. Clone repository
+
+```bash
+git clone https://github.com/username/random-forest-fruit-classification.git
+```
+
+2. Masuk ke folder project
+
+```bash
+cd random-forest-fruit-classification
+```
+
+3. Jalankan notebook menggunakan Jupyter Notebook atau Visual Studio Code.
+
+## 👨‍💻 Author
+
+**Gumelar Akhirul Ramadhan**
+
+Politeknik Astra  
+Program Studi Rekayasa Perangkat Lunak (TRPL)
+
+---
+
+⭐ Project ini dibuat sebagai tugas praktikum Machine Learning mengenai implementasi algoritma Random Forest menggunakan Python dan Scikit-learn.
