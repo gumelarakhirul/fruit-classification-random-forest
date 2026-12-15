@@ -1,3 +1,20 @@
+# Fruit Classification with Random Forests
+
+A scikit-learn notebook that classifies fruit from a labeled CSV dataset.
+
+## Start here
+
+[Open `Latihan_Random_Forest_027.ipynb`](Latihan_Random_Forest_027.ipynb)
+
+Inspect the [fruit dataset](dataset_buah_klasifikasi.csv) alongside the notebook. For a second modeling approach, see the [decision tree exercise](https://github.com/gumelarakhirul/ml-decision-tree-dataset-buah).
+
+## Notebook setup
+
+Open the notebook in Jupyter with a Python kernel. Check its imports and dataset paths before running cells in order. Keep the original data files unchanged.
+
+<details>
+<summary>Original project documentation</summary>
+
 # 🍎 Random Forest Fruit Classification
 
 Implementasi algoritma **Random Forest** menggunakan **Python** dan **Scikit-learn** untuk melakukan klasifikasi buah berdasarkan karakteristik fisiknya.
@@ -113,3 +130,5 @@ Program Studi Rekayasa Perangkat Lunak (TRPL)
 ---
 
 ⭐ Project ini dibuat sebagai tugas praktikum Machine Learning mengenai implementasi algoritma Random Forest menggunakan Python dan Scikit-learn.
+
+</details>
