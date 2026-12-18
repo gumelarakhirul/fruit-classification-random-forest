@@ -8,9 +8,18 @@ A scikit-learn notebook that classifies fruit from a labeled CSV dataset.
 
 Inspect the [fruit dataset](dataset_buah_klasifikasi.csv) alongside the notebook. For a second modeling approach, see the [decision tree exercise](https://github.com/gumelarakhirul/ml-decision-tree-dataset-buah).
 
-## Notebook setup
+## Run locally
 
-Open the notebook in Jupyter with a Python kernel. Check its imports and dataset paths before running cells in order. Keep the original data files unchanged.
+Use a fresh Python environment. Run these commands in a terminal, then select the same Python environment as the notebook kernel.
+
+```sh
+git clone https://github.com/gumelarakhirul/fruit-classification-random-forest.git
+cd fruit-classification-random-forest
+python -m pip install jupyterlab numpy pandas matplotlib scikit-learn joblib
+python -m jupyterlab Latihan_Random_Forest_027.ipynb
+```
+
+Keep `dataset_buah_klasifikasi.csv` beside the notebook. The sample contains 30 observations and two target classes in `kelas`. Run the cells in order. Back up `random_forest_buah.pkl` first if you want to keep the existing model.
 
 <details>
 <summary>Original project documentation</summary>
@@ -48,7 +57,7 @@ Target:
 Install dependency:
 
 ```bash
-pip install pandas matplotlib scikit-learn joblib
+python -m pip install numpy pandas matplotlib scikit-learn joblib
 ```
 
 ## 🚀 Tahapan
@@ -95,13 +104,12 @@ Sedangkan fitur dengan pengaruh paling kecil adalah **Ukuran Kecil**.
 ## 📁 Struktur Project
 
 ```
-random-forest-fruit-classification/
+fruit-classification-random-forest/
 │
 ├── dataset_buah_klasifikasi.csv
 ├── Latihan_Random_Forest_027.ipynb
 ├── random_forest_buah.pkl
-├── README.md
-└── images/
+└── README.md
 ```
 
 ## ▶️ Menjalankan Project
@@ -109,13 +117,13 @@ random-forest-fruit-classification/
 1. Clone repository
 
 ```bash
-git clone https://github.com/username/random-forest-fruit-classification.git
+git clone https://github.com/gumelarakhirul/fruit-classification-random-forest.git
 ```
 
 2. Masuk ke folder project
 
 ```bash
-cd random-forest-fruit-classification
+cd fruit-classification-random-forest
 ```
 
 3. Jalankan notebook menggunakan Jupyter Notebook atau Visual Studio Code.
